@@ -1,0 +1,70 @@
+{
+  "site": {
+    "logoText": "THAMANA",
+    "logoImageUrl": "/images/logo-placeholder.png",
+    "ctaLabel": "Partner With Us",
+    "closingPitch": "The architects of progress, committed to delivering excellence that powers communities.",
+    "footerTagline": "Integrated infrastructure and general services.",
+    "contact": {
+      "email": "MIRITIFRANKLINE77@GMAIL.COM",
+      "phone": "+254 721 329 117",
+      "address": "Powerstar Building, 3rd Floor, Ruiru-Nairobi Road"
+    },
+    "nav": [
+      { "label": "About Us", "href": "/about" },
+      { "label": "Our Services", "href": "/services" },
+      { "label": "Contact Us", "href": "#contact" }
+    ],
+    "endPageGraphicUrl": "/images/end-graphic-placeholder.png"
+  },
+  "home": {
+    "heroHeadline": "Bridging Complex Infrastructure with Everyday Reliability",
+    "heroSubtext": "A premier multi-sectoral provider serving as your single-point-of-contact for civil engineering, electrical systems, and logistical support.",
+    "heroGraphicUrl": "/images/hero-gif-placeholder.png",
+    "validation": [
+      { "label": "Zero-Harm Culture", "graphicUrl": "/images/val1.png" },
+      { "label": "Regulatory Compliant", "graphicUrl": "/images/val2.png" },
+      { "label": "Turnkey Solutions", "graphicUrl": "/images/val3.png" }
+    ],
+    "aboutPreview": {
+      "heading": "Our DNA",
+      "content": "Derived from the Swahili word 'Thamana' meaning Value, our company is built on the foundation of delivering high-quality, reliable, and integrated solutions. We integrate heavy engineering with agile maintenance to add tangible value to the industries we serve.",
+      "imageUrl": "/images/about-preview.png"
+    }
+  },
+  "about": {
+    "pageTitle": "About Us",
+    "part1": "Thamana Global Networks Limited is a premier multi-sectoral infrastructure and general services provider. Derived from the Swahili word 'Thamana' meaning Value, our company is built on the foundation of delivering high-quality, reliable, and integrated solutions to our clients. We serve as a single-point-of-contact for complex civil engineering, technical electrical systems, and logistical support, ensuring that every project we undertake adds tangible value to the communities and industries we serve.",
+    "imageUrl": "/images/about-pic2.png",
+    "part2": "Our business operations are anchored in Integrity, Quality, Safety First, and Reliability. We act as a single, accountable partner, managing the entire lifecycle—from material procurement to final construction and maintenance. By controlling our supply chain and strictly adhering to national building codes, energy regulations, and environmental standards, we ensure every project is safe, legally compliant, and built to last."
+  },
+  "services": {
+    "pageTitle": "Our Portfolio",
+    "list": [
+      {
+        "id": 1,
+        "name": "Power & Electrical Engineering",
+        "description": "End-to-end solutions for energy infrastructure, including the construction of power lines, maintenance of existing grids, and precision electrical installations for industrial and commercial sectors.",
+        "graphicUrl": "/images/service1.png"
+      },
+      {
+        "id": 2,
+        "name": "Civil Engineering & Construction",
+        "description": "Comprehensive road construction and turnkey housing solutions. We manage projects from the first shovel in the ground to the final interior finishes, ensuring structural integrity and aesthetic appeal.",
+        "graphicUrl": "/images/service2.png"
+      },
+      {
+        "id": 3,
+        "name": "Logistics & Supply Chain",
+        "description": "Strategic procurement and reliable transport services, including the haulage of heavy machinery, construction equipment, and bulk goods across diverse terrains to prevent costly delays.",
+        "graphicUrl": "/images/service3.png"
+      },
+      {
+        "id": 4,
+        "name": "Facility & Environmental Management",
+        "description": "Professional industrial cleaning, expert tree cutting, and land clearing. We proactively manage the physical and natural surroundings of your facilities to maintain safe, pristine, and compliant environments.",
+        "graphicUrl": "/images/service4.png"
+      }
+    ]
+  }
+}
